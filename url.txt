@@ -1,0 +1,14 @@
+# Format: name|url|option
+#   name   - output filename (no extension)
+#   url    - YouTube video or playlist URL
+#   option - leave empty for a single file,
+#            "split"    to save each chapter as its own file,
+#            "playlist" to download every entry in a playlist
+#
+# A line starting with "#" sets an album name that is prefixed to
+# every following filename as "<album>_<name>", until the next "#".
+#
+# Example:
+#   #MyAlbum
+#   track1|https://www.youtube.com/watch?v=abc123|
+#   track2|https://www.youtube.com/watch?v=def456|split
